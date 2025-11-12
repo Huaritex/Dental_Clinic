@@ -321,7 +321,7 @@ Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
 
 ## 👨‍💻 Autor
 
-Desarrollado con ❤️ para brindar la mejor experiencia en gestión de clínicas dentales.
+Desarrollado por Huaritex con ❤️ para brindar la mejor experiencia en gestión de clínicas dentales.
 
 ## 🆘 Soporte
 
